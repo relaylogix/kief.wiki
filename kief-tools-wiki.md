@@ -3,7 +3,7 @@
 
 **SD:30.03.2020**|<center>**Release**</center>|**0.0.1**
 --|--|--
-**<center>[Prerequisites](/relaylogix/kief/wiki/Prerequisites)</center>**|<center>**[Setup](/relaylogix/kief/wiki/Setup)**</center>|**<center>[Issues](relaylogix/kief/issues)</center>**
+**<center>[Prerequisites](/relaylogix/kief/wiki/Prerequisites)</center>**|<center>**[Setup](/relaylogix/kief/wiki/Setup)**</center>|**<center>[Issues](/relaylogix/kief/issues)</center>**
 </center>
 
 **Initial release of tool 30.03.2020**<br>
