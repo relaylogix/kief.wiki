@@ -1,4 +1,4 @@
 # **kief-tools wiki**
 
-**Prerequisites**<br>
+**[Prerequisites](/relaylogix/kief/wiki/Prerequisites)**<br>
 **Setup**
