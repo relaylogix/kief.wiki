@@ -16,3 +16,4 @@
 **6. Missed Block Query For SMOKE Witnesses**<br>
 **7. Current Hard Fork Version**<br>
 **8. Pulls Comments From Permlink And Randomly Picks 1 Comment**<br>
+**9. Configurable RPC Server Address**<br>
