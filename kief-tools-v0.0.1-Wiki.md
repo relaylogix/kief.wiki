@@ -1,7 +1,7 @@
 # **kief-tools wiki**
 <center>
 
-**SD:30.03.2020**|<center>**Release**</center>|**0.0.1**
+**SD:30.03.2020**|<center>**Release**</center>|**v0.0.1**
 --|--|--
 **<center>[Prerequisites](/relaylogix/kief/wiki/Prerequisites)</center>**|<center>**[Setup](/relaylogix/kief/wiki/Setup)**</center>|**<center>[Issues](/relaylogix/kief/issues)</center>**
 </center>
